@@ -1,0 +1,55 @@
+<!-- Bagian tabel data mahasiswa -->
+<!-- TABLE -->
+<div class="table-panel">
+  <!-- Header bagian tabel -->
+  <div class="table-header">
+    <!-- Judul tabel -->
+    <h2>📋 Data Mahasiswa</h2>
+    <!-- Badge untuk menampilkan jumlah data -->
+    <span class="badge" id="countBadge">0 data</span>
+  </div>
+
+  <!-- Pembungkus tabel agar lebih rapi dan bisa di-scroll jika layar kecil -->
+  <div class="table-wrap">
+    <!-- Elemen tabel -->
+    <table>
+      <!-- Bagian kepala tabel -->
+      <thead>
+        <!-- Baris judul kolom -->
+        <tr>
+          <!-- Kolom nomor urut -->
+          <th>#</th>
+          <!-- Kolom NIM -->
+          <th>NIM</th>
+          <!-- Kolom nama mahasiswa -->
+          <th>Nama</th>
+          <!-- Kolom alamat -->
+          <th>Alamat</th>
+          <!-- Kolom jenis kelamin -->
+          <th>JK</th>
+          <!-- Kolom tanggal lahir -->
+          <th>TTL</th>
+          <!-- Kolom aksi seperti edit dan hapus -->
+          <th>Aksi</th>
+        </tr>
+      </thead>
+
+      <!-- Isi tabel akan dimasukkan ke sini oleh JavaScript -->
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <!-- Tampilan jika data masih kosong -->
+    <div class="empty-state" id="emptyState">
+      <!-- Ikon folder sebagai tanda belum ada data -->
+      <div class="emoji">📂</div>
+      <!-- Pesan bahwa data belum tersedia -->
+      <p>Belum ada data.<br>Silakan isi form & klik Simpan.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Penutup elemen utama sebelumnya -->
+</div>
+
+<!-- Kotak notifikasi / pesan toast -->
+<div class="toast" id="toast"></div>
